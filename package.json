@@ -6,7 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "start:node": "next start -p 3000",
+    "start:switchyard": "__NEXT_EXPERIMENTAL_SWITCHYARD_BINARY=./bin/switchyard next start --experimental-new-server -p 3000"
   },
   "dependencies": {
     "next": "16.5.0",
@@ -18,6 +20,7 @@
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "autocannon": "^9.0.0",
     "eslint": "^10",
     "eslint-config-next": "16.5.0",
     "tailwindcss": "4.3.3",
